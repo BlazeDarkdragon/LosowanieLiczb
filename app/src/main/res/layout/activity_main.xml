@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@color/pink">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LOSOWANIE LICZB!"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.004"
+        android:layout_marginBottom="50px" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="25sp"
+        android:text="Podaj swoją liczbę:"
+        android:layout_marginBottom="50px"
+        android:id="@+id/Liczba"/>
+
+    <EditText
+        android:id="@+id/Edit"
+        android:layout_width="wrap_content"
+        android:layout_height="86dp"
+        android:layout_marginBottom="50px"
+        android:hint="Wpisz liczbę z zakresu 1-100"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:textSize="25sp" />
+
+    <Button
+        android:layout_width="175dp"
+        android:layout_height="wrap_content"
+        android:text="Losuj"
+        android:id="@+id/Losowanie"
+        android:onClick="Losowanie"
+        android:textSize="25sp"
+        android:textColor="@color/black"
+        android:background="@color/red"
+        android:layout_marginBottom="25sp"/>
+
+    <Button
+        android:layout_width="175dp"
+        android:layout_height="wrap_content"
+        android:text="Resetuj"
+        android:textSize="25sp"
+        android:id="@+id/Resetowanie"
+        android:onClick="Resetowanie"
+        android:layout_marginBottom="50px"
+        android:textColor="@color/black"
+        android:background="@color/red"/>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+            <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="25sp"
+            android:text="Liczba prób:"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textSize="25sp"
+            android:id="@+id/Proby"
+            android:layout_marginLeft="40px"
+            android:text="0"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="25sp"
+        android:layout_marginTop="50px"
+        android:id="@+id/Podpowiedz"/>
+
+</LinearLayout>
